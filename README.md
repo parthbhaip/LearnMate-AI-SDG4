@@ -95,7 +95,7 @@ The tests check question retrieval, detail mode, fallback behaviour, topic filte
 
 ## GitHub publication
 
-This source package is ready to publish, but **no public GitHub repository has been created by this project-generation step**. Create a new public repository named `LearnMate-AI-SDG4`, upload this folder, and add the resulting real URL to the report before submission. Do not submit a placeholder URL.
+The project files and report drafts are uploaded to [parthbhaip/LearnMate-AI-SDG4](https://github.com/parthbhaip/LearnMate-AI-SDG4). The repository is currently **private**. Before submitting to Lenovo, make it public so evaluators can access it, then place the same URL in Section 7 of the report. The report still needs your institute/department, academic year/batch and submission date.
 
 ## Suggested screenshot evidence
 
