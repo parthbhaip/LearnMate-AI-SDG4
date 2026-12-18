@@ -95,7 +95,7 @@ The tests check question retrieval, detail mode, fallback behaviour, topic filte
 
 ## GitHub publication
 
-The project files and report drafts are uploaded to [parthbhaip/LearnMate-AI-SDG4](https://github.com/parthbhaip/LearnMate-AI-SDG4). The repository is currently **private**. Before submitting to Lenovo, make it public so evaluators can access it, then place the same URL in Section 7 of the report. The report still needs your institute/department, academic year/batch and submission date.
+The source package, personalized DOCX and named PDF draft are uploaded to [parthbhaip/LearnMate-AI-SDG4](https://github.com/parthbhaip/LearnMate-AI-SDG4). The repository is currently **private**; make it public before sharing it with Lenovo evaluators. The DOCX already includes the repository URL in Section 7. Fill in the institute/department, academic year/batch and submission date. The PDF has your name on the cover but remains a draft because it has not been re-exported with the repository URL and remaining details.
 
 ## Suggested screenshot evidence
 
