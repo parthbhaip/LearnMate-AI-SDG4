@@ -1,0 +1,138 @@
+[
+  {
+    "topic": "Artificial Intelligence",
+    "title": "Artificial Intelligence (AI)",
+    "question": "What is artificial intelligence?",
+    "keywords": ["AI", "intelligent systems", "human intelligence", "automation", "problem solving"],
+    "simple_answer": "Artificial Intelligence (AI) is a field of computing that builds systems able to perform tasks that usually need human intelligence. Examples include understanding language, recognizing images, making recommendations and solving problems.",
+    "detailed_answer": "Artificial Intelligence is the broad area of computing concerned with designing systems that perceive information, reason, learn or act toward goals. AI includes several approaches, such as rule-based systems, machine learning, deep learning and natural language processing. A system is not automatically intelligent just because it is automated; the method and task matter."
+  },
+  {
+    "topic": "Artificial Intelligence",
+    "title": "AI vs Machine Learning",
+    "question": "What is the difference between AI and machine learning?",
+    "keywords": ["difference", "AI", "ML", "subset", "learn from data"],
+    "simple_answer": "AI is the larger field of making computers perform intelligent tasks. Machine Learning (ML) is one part of AI in which a model learns patterns from examples or data instead of relying only on hand-written rules.",
+    "detailed_answer": "Artificial Intelligence is the umbrella discipline. Machine Learning is a subfield that uses data and algorithms to fit a model, then uses that model to make predictions or decisions on new inputs. Some AI systems are rule-based and do not learn from data; many modern AI systems use ML."
+  },
+  {
+    "topic": "Machine Learning",
+    "title": "Machine Learning",
+    "question": "What is machine learning?",
+    "keywords": ["ML", "training", "dataset", "patterns", "prediction", "supervised", "unsupervised", "reinforcement"],
+    "simple_answer": "Machine Learning is a way for computers to learn patterns from data and use those patterns to make predictions or decisions. A model is trained with examples and then evaluated on data it has not seen before.",
+    "detailed_answer": "A machine-learning workflow commonly includes collecting and preparing data, selecting an algorithm, training a model, evaluating it on held-out data and improving it. Common learning settings include supervised learning (labelled examples), unsupervised learning (finding structure without labels) and reinforcement learning (learning from rewards and penalties)."
+  },
+  {
+    "topic": "Machine Learning",
+    "title": "Supervised and Unsupervised Learning",
+    "question": "Explain supervised learning and unsupervised learning.",
+    "keywords": ["labelled data", "classification", "regression", "clustering", "unlabelled data"],
+    "simple_answer": "Supervised learning uses examples that already have correct labels, such as emails marked spam or not spam. Unsupervised learning works with unlabelled data and looks for patterns, such as grouping similar customers.",
+    "detailed_answer": "In supervised learning, each training example has an input and a known target. Classification predicts a category; regression predicts a numeric value. In unsupervised learning, the data has no target labels, and techniques such as clustering or dimensionality reduction reveal structure."
+  },
+  {
+    "topic": "Deep Learning",
+    "title": "Deep Learning",
+    "question": "What is deep learning?",
+    "keywords": ["neural network", "multiple layers", "hierarchical features", "images", "speech"],
+    "simple_answer": "Deep Learning is a type of machine learning that uses neural networks with multiple layers. These layers can learn increasingly complex patterns from large amounts of data, for example in images, speech and text.",
+    "detailed_answer": "Deep learning uses multi-layer neural networks to transform input data through a sequence of learned representations. Early layers may detect simple patterns, while deeper layers combine them into more complex features. Training usually adjusts weights using a loss function and an optimisation method such as gradient descent with backpropagation."
+  },
+  {
+    "topic": "Deep Learning",
+    "title": "Artificial Neural Network (ANN)",
+    "question": "What is an artificial neural network and what is it inspired by?",
+    "keywords": ["ANN", "neurons", "brain", "weights", "input layer", "hidden layer", "output layer"],
+    "simple_answer": "An Artificial Neural Network (ANN) is a computing model made of connected units called neurons. It is loosely inspired by the way biological brains process information. The network learns by adjusting connection weights.",
+    "detailed_answer": "An ANN is organised into layers of computational units. The input layer receives features, hidden layers transform them using weighted sums and activation functions, and the output layer produces a prediction. During training, the network adjusts weights to reduce the difference between predicted and target outputs."
+  },
+  {
+    "topic": "Deep Learning",
+    "title": "Multilayer Perceptron (MLP)",
+    "question": "What is a multilayer perceptron?",
+    "keywords": ["MLP", "feedforward", "hidden layers", "input", "output", "weights"],
+    "simple_answer": "A Multilayer Perceptron (MLP) is a feedforward neural network with an input layer, one or more hidden layers and an output layer. Information moves forward through the network to produce a result.",
+    "detailed_answer": "An MLP consists of fully connected layers. Each neuron calculates a weighted sum of its inputs, adds a bias and applies an activation function. The network is called feedforward because signals move from input to output without recurrent feedback connections."
+  },
+  {
+    "topic": "Natural Language Processing",
+    "title": "Natural Language Processing (NLP)",
+    "question": "What is natural language processing?",
+    "keywords": ["NLP", "human language", "text", "speech", "understand", "process"],
+    "simple_answer": "Natural Language Processing (NLP) helps computers work with human language. It is used in chatbots, translation, search, speech assistants and analysing written feedback.",
+    "detailed_answer": "NLP combines computational linguistics and machine-learning methods to process text or speech. Typical tasks include tokenization, language identification, sentiment analysis, named-entity recognition, translation, question answering and text summarisation."
+  },
+  {
+    "topic": "Natural Language Processing",
+    "title": "Tokenization",
+    "question": "What is tokenization in NLP?",
+    "keywords": ["tokens", "split text", "words", "sentences", "text processing"],
+    "simple_answer": "Tokenization breaks text into smaller units called tokens. Depending on the task, tokens may be words, subwords, characters or sentences.",
+    "detailed_answer": "Tokenization is a preprocessing step that segments a text sequence into units a model can process. Word tokenization splits on word boundaries, while subword tokenization can split rare or unfamiliar words into reusable pieces. Punctuation and language-specific rules can affect the result."
+  },
+  {
+    "topic": "Natural Language Processing",
+    "title": "Sentiment Analysis",
+    "question": "What is sentiment analysis?",
+    "keywords": ["positive", "negative", "neutral", "opinion", "emotion", "reviews"],
+    "simple_answer": "Sentiment analysis is an NLP task that estimates whether text expresses a positive, negative or neutral opinion. It can be used to summarise customer reviews or feedback.",
+    "detailed_answer": "Sentiment analysis classifies or scores opinions expressed in text. Systems may use lexicons, traditional machine learning or neural language models. Sarcasm, mixed opinions, cultural context and multilingual text make the task difficult, so outputs should be treated as estimates."
+  },
+  {
+    "topic": "Python Fundamentals",
+    "title": "Python Variables and Data Types",
+    "question": "What are variables and data types in Python?",
+    "keywords": ["int", "float", "str", "bool", "store values", "variable name"],
+    "simple_answer": "A variable is a name used to refer to a value. Common Python data types include int for whole numbers, float for decimal numbers, str for text and bool for True or False values.",
+    "detailed_answer": "Python variables are created by assignment, for example age = 18. Python is dynamically typed, so the type is associated with the value at runtime. Common built-in types include int, float, str, bool, list, tuple, dict and set. Variable names cannot contain spaces or begin with a digit."
+  },
+  {
+    "topic": "Python Fundamentals",
+    "title": "Python Conditions and Loops",
+    "question": "How do if else conditions and for loops work in Python?",
+    "keywords": ["if", "elif", "else", "for", "while", "condition", "repeat"],
+    "simple_answer": "An if statement runs code when a condition is true. elif checks another condition and else handles the remaining case. A for loop repeats code for each item in a sequence or range.",
+    "detailed_answer": "Python control flow uses conditional statements and loops. Use if/elif/else to choose a branch based on Boolean expressions. Use for when iterating over a sequence or range, and while when repetition should continue while a condition remains true. Indentation defines each code block."
+  },
+  {
+    "topic": "Python Fundamentals",
+    "title": "Python Functions",
+    "question": "How do you define a function in Python?",
+    "keywords": ["def", "return", "parameters", "reusable code", "function"],
+    "simple_answer": "Use the def keyword to define a function. A function groups reusable instructions. It can accept parameters and use return to send a result back to the caller.",
+    "detailed_answer": "A Python function is defined with def, followed by a name, parameter list and an indented body. Parameters receive input values. A return statement ends the function and provides a value; without return, the function returns None."
+  },
+  {
+    "topic": "Prompt Engineering",
+    "title": "Prompt Engineering",
+    "question": "What is prompt engineering and why are clear prompts useful?",
+    "keywords": ["generative AI", "context", "instructions", "format", "expected output", "prompt"],
+    "simple_answer": "Prompt engineering means writing clear instructions for an AI tool. A useful prompt gives context, explains the task, states important constraints and describes the expected output format.",
+    "detailed_answer": "Prompt engineering structures the input given to a generative model. A strong prompt commonly defines the role or context, task, audience, constraints, examples (when helpful) and output format. Detailed prompts can improve relevance and consistency, but they do not guarantee factual accuracy; important outputs still need review."
+  },
+  {
+    "topic": "AI Agents and Chatbots",
+    "title": "AI Agent",
+    "question": "What is an AI agent?",
+    "keywords": ["environment", "perceive", "sensors", "actions", "actuators", "goal", "decision"],
+    "simple_answer": "An AI agent observes information from its environment, makes decisions and takes actions to achieve a goal. A simple software agent may receive a user request, choose an action and return a response.",
+    "detailed_answer": "An AI agent can be described through a perception-decision-action cycle. It receives observations, processes them using rules or a learned model, selects an action and affects its environment. Not every chatbot is an autonomous agent; the level of autonomy depends on its tools, permissions and control loop."
+  },
+  {
+    "topic": "AI Agents and Chatbots",
+    "title": "Rule-Based Chatbot",
+    "question": "What is a rule-based chatbot?",
+    "keywords": ["predefined rules", "flowchart", "fixed response", "decision tree", "script"],
+    "simple_answer": "A rule-based chatbot follows predefined rules, keywords or a conversation flow. It is predictable for known questions but may fail when a user asks something outside its programmed paths.",
+    "detailed_answer": "A rule-based chatbot maps user inputs or conversation states to programmed responses and actions. Botpress-style visual flow builders can help designers create these paths. The chatbot does not necessarily learn from conversations; its behaviour changes when the rules or content are edited."
+  },
+  {
+    "topic": "AI Agents and Chatbots",
+    "title": "Chatbot",
+    "question": "What is a chatbot and how does it respond?",
+    "keywords": ["conversation", "text interface", "virtual assistant", "reply", "user query"],
+    "simple_answer": "A chatbot is software that communicates with people through text or voice. It receives a message, interprets it using rules or language-processing methods, and provides a response.",
+    "detailed_answer": "A chatbot typically receives a message, interprets the user's intent, retrieves information or executes a configured flow, and formats a reply. A chatbot may be rule-based, retrieval-based or connected to a generative language model. Human oversight is important for sensitive or high-impact decisions."
+  }
+]

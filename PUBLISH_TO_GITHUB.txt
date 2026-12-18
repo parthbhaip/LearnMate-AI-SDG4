@@ -1,0 +1,22 @@
+GITHUB PUBLISHING STEPS (MANDATORY FOR LENOVO LEAP)
+
+The repository URL is not created by this package. Publish the code under your own GitHub account so you can truthfully provide the public link.
+
+1. Sign in at https://github.com and create a NEW PUBLIC repository named:
+   LearnMate-AI-SDG4
+   Do not initialise it with a README, .gitignore or license (these files are already in this package).
+
+2. Open PowerShell or Command Prompt in the extracted project folder and run:
+
+   git init
+   git add .
+   git commit -m "Initial LearnMate AI SDG 4 capstone"
+   git branch -M main
+   git remote add origin https://github.com/YOUR-USERNAME/LearnMate-AI-SDG4.git
+   git push -u origin main
+
+3. Replace YOUR-USERNAME with your GitHub username.
+4. Open the new repository in a private/incognito browser window and confirm that README.md and the source files are visible.
+5. Copy the real repository URL and replace the orange placeholder in Section 7 of the Word/PDF report. Export the revised Word file to PDF again.
+
+Do not submit an invented or placeholder GitHub URL. The Lenovo brief states that a GitHub/Drive link is mandatory.

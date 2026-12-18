@@ -1,0 +1,12 @@
+LENOVO LEAP MILESTONE 8 - FINAL SUBMISSION STEPS
+
+1. Replace the name/institute/academic details placeholders on the report cover.
+2. Run the app locally: open the project folder in terminal and run `python run.py`; then visit http://127.0.0.1:8000.
+3. Capture fresh screenshots from your own laptop if your mentor expects device-specific proof-of-work.
+4. Publish the source folder to a public GitHub repository. Follow PUBLISH_TO_GITHUB.txt.
+5. Insert the real GitHub URL in Section 7 and export the revised Word report to PDF.
+6. Rename the final PDF to the Lenovo pattern: SDG4_LearnMateAI_YourName.pdf (replace YourName with your full name).
+7. In Milestone 8, upload the final PDF in the Assignments file-upload control.
+8. In the separate “What did you learn in this course?” field, paste the contents of LEARNING_SUMMARY.txt. It is 451 characters, below the 500-character maximum shown in the portal screenshot.
+
+The included report and source are prepared drafts. The public GitHub link and final portal upload must be completed in your own account.

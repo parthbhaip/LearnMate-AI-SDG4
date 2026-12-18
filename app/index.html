@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LearnMate AI is an offline-first study support chatbot prototype for foundational AI and computing topics.">
+  <title>LearnMate AI | Study Support</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark" aria-hidden="true">LM</div>
+    <div class="brand-copy"><strong>LearnMate AI</strong><span>Study support, made clearer</span></div>
+    <div class="top-tag">SDG 4 · Quality Education</div>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR LEARNING COMPANION</p>
+        <h1>Understand the concept.<br><span>Build the confidence.</span></h1>
+        <p class="hero-text">Ask questions about AI, Python, machine learning and more. LearnMate searches its study notes and explains the closest matching concept in clear language.</p>
+        <div class="hero-pills"><span>Offline-first</span><span>Simple explanations</span><span>Practice quizzes</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="book-icon">✦</div><div class="floating-note note-one">Ask</div><div class="floating-note note-two">Learn</div>
+      </div>
+    </section>
+
+    <section class="content-grid">
+      <section class="chat-panel panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow">LEARNING CHAT</p><h2>Ask LearnMate</h2></div>
+          <span class="status"><i></i> Ready</span>
+        </div>
+        <div class="settings-row">
+          <label>Topic
+            <select id="topicSelect"><option>All topics</option></select>
+          </label>
+          <label>Explanation
+            <select id="modeSelect"><option>Simple</option><option>Detailed</option></select>
+          </label>
+        </div>
+        <div class="messages" id="messages" aria-live="polite">
+          <div class="message bot-message">
+            <div class="avatar">LM</div>
+            <div class="bubble-wrap"><span class="sender">LearnMate</span><div class="bubble">Hi! I can help you revise the concepts from your AI course. Try asking, “What is machine learning?” or “Explain tokenization.”</div></div>
+          </div>
+        </div>
+        <div class="quick-prompts" aria-label="Suggested questions">
+          <button type="button" class="prompt-chip" data-prompt="What is machine learning?">Machine learning</button>
+          <button type="button" class="prompt-chip" data-prompt="Explain tokenization in NLP.">Tokenization</button>
+          <button type="button" class="prompt-chip" data-prompt="How do I define a function in Python?">Python functions</button>
+        </div>
+        <form id="chatForm" class="composer">
+          <label class="sr-only" for="questionInput">Your question</label>
+          <input id="questionInput" maxlength="500" autocomplete="off" placeholder="Type your learning question..." required>
+          <button type="submit" id="sendButton">Send <span aria-hidden="true">➜</span></button>
+        </form>
+        <p class="privacy-note">Demo mode: questions are processed locally by this app and are not saved to a student profile.</p>
+      </section>
+
+      <aside class="side-column">
+        <section class="panel learning-panel">
+          <p class="eyebrow">KEEP PRACTISING</p>
+          <h2>Quick knowledge check</h2>
+          <p class="muted">Test a concept with a short multiple-choice question and get an explanation.</p>
+          <button type="button" class="secondary-button" id="newQuizButton">Start a quiz <span>↗</span></button>
+          <div id="quizArea" class="quiz-area hidden"></div>
+        </section>
+        <section class="panel topics-panel">
+          <p class="eyebrow">STUDY AREAS</p>
+          <h2>Explore topics</h2>
+          <div class="topic-list" id="topicList">
+            <div class="topic-row"><span class="topic-symbol">AI</span><span>Artificial Intelligence</span></div>
+            <div class="topic-row"><span class="topic-symbol">ML</span><span>Machine Learning</span></div>
+            <div class="topic-row"><span class="topic-symbol">DL</span><span>Deep Learning</span></div>
+            <div class="topic-row"><span class="topic-symbol">NLP</span><span>Natural Language Processing</span></div>
+            <div class="topic-row"><span class="topic-symbol">Py</span><span>Python Fundamentals</span></div>
+            <div class="topic-row"><span class="topic-symbol">Pr</span><span>Prompt Engineering</span></div>
+            <div class="topic-row"><span class="topic-symbol">Bot</span><span>AI Agents and Chatbots</span></div>
+          </div>
+        </section>
+        <section class="disclaimer-card">
+          <strong>Learning aid, not an answer key</strong>
+          <p>Answers come from a small curated knowledge base. Check important or syllabus-specific information with your teacher.</p>
+        </section>
+      </aside>
+    </section>
+
+    <footer class="footer"><span>LearnMate AI · Student capstone prototype</span><span>Aligned with SDG 4: Quality Education</span></footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
