@@ -5,6 +5,4 @@ Account: parthbhaip
 Branch: main
 Visibility: Private
 
-The source code, documentation, screenshots, personalized report and learning summary have been uploaded. The Lenovo evaluator will not be able to open this repository while it is private. Before submission, make it public so the evaluator can inspect it. The repository URL is already included in Section 7 of the report.
-
-The editable report also still needs your institute/department, academic year/batch and submission date. Do not submit it until those fields are filled and the repository is accessible to the evaluator.
+The repository already contains the project source, documentation, screenshots, tests, license, learning summary, editable report and named PDF. The report includes your GitHub URL in Section 7. The evaluator cannot open a private repository, so make it public before submission and confirm the URL works when signed out.
