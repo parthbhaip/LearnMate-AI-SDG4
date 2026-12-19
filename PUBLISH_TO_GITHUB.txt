@@ -3,6 +3,6 @@ GITHUB REPOSITORY STATUS
 Repository: https://github.com/parthbhaip/LearnMate-AI-SDG4
 Account: parthbhaip
 Branch: main
-Visibility: Private
+Visibility: Public
 
-The repository already contains the project source, documentation, screenshots, tests, license, learning summary, editable report and named PDF. The report includes your GitHub URL in Section 7. The evaluator cannot open a private repository, so make it public before submission and confirm the URL works when signed out.
+The public repository contains the project source, documentation, screenshots, tests, license, learning summary, editable report and named PDF. The report includes your GitHub URL in Section 7. The repository page was verified as publicly accessible.

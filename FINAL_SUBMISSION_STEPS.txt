@@ -4,7 +4,7 @@ The report has been checked against the screenshots' rubric. It includes the sel
 
 1. Run the app locally: open the project folder in a terminal, run python run.py, then visit http://127.0.0.1:8000.
 2. The package already includes three prototype screenshots showing the homepage, chat response and quiz feedback. Capture fresh screenshots on your own laptop if your mentor requires device-specific proof-of-work.
-3. The source package is uploaded to https://github.com/parthbhaip/LearnMate-AI-SDG4. The repository is currently private. Make it public before sharing the link with the Lenovo evaluator.
+3. The source package is uploaded to the public repository https://github.com/parthbhaip/LearnMate-AI-SDG4. The report includes this link in Section 7.
 4. The report contains the GitHub link in Section 7. The PDF is named SDG4_LearnMateAI_Parth_Ramchandra_Bhaip.pdf.
 5. In Milestone 8, upload the PDF in the Assignments file-upload control.
 6. In the separate “What did you learn in this course?” field, paste LEARNING_SUMMARY.txt. The summary is 451 characters, below the portal's 500-character limit.

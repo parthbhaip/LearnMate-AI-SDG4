@@ -95,7 +95,7 @@ The tests check question retrieval, detail mode, fallback behaviour, topic filte
 
 ## GitHub publication
 
-The complete project package, including source code, screenshots, tests, the editable report and the named PDF, is uploaded to [parthbhaip/LearnMate-AI-SDG4](https://github.com/parthbhaip/LearnMate-AI-SDG4). The repository is currently **private**. Make it public before sharing it with Lenovo evaluators so they can open the link in Section 7 of the report.
+The complete project package, including source code, screenshots, tests, the editable report and the named PDF, is uploaded to the public [parthbhaip/LearnMate-AI-SDG4](https://github.com/parthbhaip/LearnMate-AI-SDG4) repository. The report includes this link in Section 7.
 
 The report is personalized for Parth Ramchandra Bhaip. The blank institute, batch and date fields from the draft cover were removed. Existing screenshots show the prototype interface and sample interactions; capture fresh screenshots on your own laptop if your mentor requests device-specific evidence.
 ## Suggested screenshot evidence
